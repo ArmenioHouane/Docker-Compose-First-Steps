@@ -1,0 +1,142 @@
+# Task Manager Docker Project - Git Ignore File
+
+# ==============================================
+# ENVIRONMENT & SECRETS
+# ==============================================
+
+# Environment files with sensitive data
+.env
+.env.local
+.env.production
+.env.staging
+
+# Keep example file for reference
+!.env.example
+
+# Secrets and certificates
+*.key
+*.pem
+*.p12
+*.crt
+*.csr
+secrets/
+certs/
+
+# ==============================================
+# DOCKER & CONTAINERS
+# ==============================================
+
+# Docker override files (except security)
+docker-compose.override.yml
+!docker-compose.security.yml
+
+# Docker build cache
+.dockerignore
+
+# ==============================================
+# LOGS & MONITORING
+# ==============================================
+
+# Application logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Docker logs
+docker-logs/
+
+# ==============================================
+# BACKUPS & DATA
+# ==============================================
+
+# Database backups
+backups/
+*.sql
+*.dump
+
+# Temporary data files
+data/
+tmp/
+temp/
+
+# ==============================================
+# NODE.JS & NPM
+# ==============================================
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# ==============================================
+# DEVELOPMENT TOOLS
+# ==============================================
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ==============================================
+# SECURITY & AUDIT
+# ==============================================
+
+# Security scan results
+security-reports/
+vulnerability-reports/
+
+# Audit logs
+audit/
+*.audit
+
+# ==============================================
+# TESTING
+# ==============================================
+
+# Test results
+test-results/
+coverage/
+.nyc_output/
+
+# ==============================================
+# MISCELLANEOUS
+# ==============================================
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Lock files (keep package-lock.json for consistency)
+# yarn.lock
+
+# Build artifacts
+dist/
+build/
